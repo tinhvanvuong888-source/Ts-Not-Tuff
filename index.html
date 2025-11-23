@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyên tố Ts (Tennessine)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom right, #d9e4ff, #f7f9ff);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            background: #ffffff;
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            text-align: center;
+            color: #2457f5;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .symbol-box {
+            font-size: 60px;
+            font-weight: 600;
+            text-align: center;
+            width: 120px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 15px;
+            background: #2457f5;
+            color: white;
+            box-shadow: 0 5px 15px rgba(36,87,245,0.4);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            width: 30%;
+            background: #f0f4ff;
+            font-weight: 600;
+            color: #2457f5;
+        }
+
+        tr:hover {
+            background: #f7faff;
+        }
+
+        .btn-box {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin: 8px;
+            border: none;
+            border-radius: 8px;
+            background: #2457f5;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1a3fb5;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Nguyên tố Ts – Ten-nét-xin</h1>
+    <div class="symbol-box">Ts</div>
+
+    <table>
+        <tr><th>Tên tiếng Việt</th><td>Ten-nét-xin</td></tr>
+        <tr><th>Tên tiếng Anh</th><td>Tennessine</td></tr>
+        <tr><th>Phiên âm</th><td>/ˈtɛnəsɪn/</td></tr>
+        <tr><th>Số thứ tự ô</th><td>117</td></tr>
+        <tr><th>Nguyên tử khối</th><td>294 u</td></tr>
+        <tr><th>Độ âm điện</th><td>2.0</td></tr>
+        <tr><th>Nhóm</th><td>VIIA (Nhóm A)</td></tr>
+        <tr><th>Chu kì</th><td>7</td></tr>
+        <tr><th>Cấu hình electron</th><td>1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s² 4f¹⁴ 5d¹⁰ 6p⁶ 7s² 5f¹⁴ 6d¹⁰ 7p⁵</td></tr>
+        <tr><th>Số oxi hoá</th><td>-1, +1, +3, +5, +7</td></tr>
+        <tr>
+            <th>Tính chất vật lý</th>
+            <td>
+                • Là một nguyên tố rất hiếm, chưa được nghiên cứu nhiều.<br>
+                • Không có tính ổn định cao, có thể phân hủy nhanh chóng.
+            </td>
+        </tr>
+
+        <tr>
+            <th>Tính chất hóa học</th>
+            <td>
+                • Cũng giống như các nguyên tố trong nhóm VIIA, Ts có tính oxy hóa mạnh.<br>
+                • Phản ứng với các kim loại và phi kim tạo thành hợp chất.
+            </td>
+        </tr>
+
+        <tr>
+            <th>Ứng dụng</th>
+            <td>
+                • Chưa có ứng dụng thực tế do tính chất hiếm và không ổn định.
+            </td>
+        </tr>
+
+        <tr>
+            <th>Phương trình phản ứng</th>
+            <td>
+                Ts₂ + H₂ → 2TsH
+            </td>
+        </tr>
+    </table>
+
+    <div class="btn-box">
+        <button onclick="speak('Ten-nét-xin', 'vi-VN')">Phát âm Tiếng Việt</button>
+        <button onclick="speak('Tennessine', 'en-US')">Phát âm Anh – Mỹ</button>
+        <button onclick="speak('Tennessine', 'en-GB')">Phát âm Anh – Anh</button>
+    </div>
+</div>
+
+<script>
+function speak(text, lang) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang;
+    speechSynthesis.speak(u);
+}
+</script>
+
+</body>
+</html>
